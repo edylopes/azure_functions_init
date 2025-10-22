@@ -1,0 +1,1 @@
+{"Timestamp":"2025-10-22T18:28:54.1613067Z","NumberOfCores":8,"FunctionSnapshots":{"Host.Functions.QueueTriggerOrderProcessor":{"Concurrency":1}}}{"Timestamp":"2025-10-22T18:29:04.261514Z","NumberOfCores":8,"FunctionSnapshots":{"Host.Functions.QueueTriggerOrderProcessor":{"Concurrency":2}}}

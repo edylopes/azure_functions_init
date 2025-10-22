@@ -1,0 +1,10 @@
+@Host=http://localhost:7071/api/HttpTriggersendOrder
+
+POST {{Host}}
+Content-Type: application/json
+
+{
+    "name": "Ednei Lopes",
+    "totalAmount": 33.44
+    
+}
